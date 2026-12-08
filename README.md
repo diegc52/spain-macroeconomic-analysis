@@ -27,8 +27,6 @@ Rscript analysis.R
 
 Figures are saved to `figures/` and tables to `results/`.
 
-## Limitations
-The original data were provided through the university course platform and are not included. The revised script has not been executed against those files. Year-over-year calculations assume consecutive quarterly observations. The economic climate categories are project-defined heuristics, not official recession classifications. Validation uses only 2024; performance may not generalize. Predictions require contemporaneous predictor values and are conditional estimates rather than unconditional forecasts. Scenario shocks are two percentage points for the IPI growth model or two percent of the IPI level for level-based models, with unemployment held fixed. No verified numerical results are reported here.
 
 ## Data and permissions
 Do not redistribute course datasets without authorization. Obtain author agreement before making the repository public. No open-source license is granted by this README.
